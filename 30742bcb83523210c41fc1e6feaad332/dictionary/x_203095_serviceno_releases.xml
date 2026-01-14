@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a32ae51f83d2b210c41fc1e6feaad399" label="ServiceNow Releases" max_length="40" name="x_203095_serviceno_releases" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Release Type" max_length="40" name="release_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Minor Release" sequence="1" value="minor"/>
+                <element inactive_on_update="false" label="Patch Release" sequence="2" value="patch"/>
+                <element inactive_on_update="false" label="Hotfix" sequence="3" value="hotfix"/>
+                <element inactive_on_update="false" label="Major Release" sequence="0" value="major"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Release Family" max_length="40" name="family" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Quebec" sequence="6" value="quebec"/>
+                <element inactive_on_update="false" label="Utah" sequence="2" value="utah"/>
+                <element inactive_on_update="false" label="Paris" sequence="7" value="paris"/>
+                <element inactive_on_update="false" label="Tokyo" sequence="3" value="tokyo"/>
+                <element inactive_on_update="false" label="Orlando" sequence="8" value="orlando"/>
+                <element inactive_on_update="false" label="Washington" sequence="0" value="washington"/>
+                <element inactive_on_update="false" label="San Diego" sequence="4" value="sandiego"/>
+                <element inactive_on_update="false" label="Vancouver" sequence="1" value="vancouver"/>
+                <element inactive_on_update="false" label="Rome" sequence="5" value="rome"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Version" mandatory="true" max_length="40" name="release_version" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="scheduled" label="Status" max_length="40" name="status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Scheduled" sequence="0" value="scheduled"/>
+                <element inactive_on_update="false" label="Released" sequence="1" value="released"/>
+                <element inactive_on_update="false" label="Deprecated" sequence="2" value="deprecated"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Release Notes" max_length="4000" name="release_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Release Date" mandatory="true" max_length="40" name="release_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Release Name" mandatory="true" max_length="80" name="release_name" type="string"/>
+    </element>
+</database>

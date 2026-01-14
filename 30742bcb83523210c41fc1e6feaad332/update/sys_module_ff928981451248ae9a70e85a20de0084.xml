@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:4355b080-4102-4440-9122-4b8084c6d624",
+  "metadata": {
+    "timestamp": "2026-01-13T00:59:24.064Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.1.1",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-203095-servicenow-r",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-203095-servicenow-r@1.0.0?sys_scope_id=30742bcb83523210c41fc1e6feaad332",
+      "description": "[BUILD AGENT GENERATED]:  An application to store ServiceNow releases and display release schedules on a yearly view, allowing users to view release notes by release date",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-203095-servicenow-r@1.0.0?sys_scope_id=30742bcb83523210c41fc1e6feaad332"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-203095-servicenow-r@1.0.0?sys_scope_id=30742bcb83523210c41fc1e6feaad332"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_203095_serviceno/x-203095-servicenow-r/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-12 23:26:38</sys_created_on>
+        <sys_id>ff928981451248ae9a70e85a20de0084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_203095_serviceno/x-203095-servicenow-r/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Servicenow Notes" source="x_203095_serviceno">30742bcb83523210c41fc1e6feaad332</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Servicenow Notes">30742bcb83523210c41fc1e6feaad332</sys_scope>
+        <sys_update_name>sys_module_ff928981451248ae9a70e85a20de0084</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-12 23:26:38</sys_updated_on>
+    </sys_module>
+</record_update>
